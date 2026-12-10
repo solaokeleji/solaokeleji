@@ -24,8 +24,8 @@ House-Prices-Predictions	Kaggle challenge predicting house prices in Ames, Iowa
 
 ### Research
 
-    - Impact of design aspects on iron removal efficiencies from coal mine drainage in full-scale lagoons (Ecological Engineering, 2024)
-    - Seasonal variation of iron removal in coal mine water discharge lagoons and constructed wetlands (Environmental Processes, 2025)
+    - [Impact of design aspects on iron removal efficiencies from coal mine drainage in full-scale lagoons](https://doi.org/10.1016/j.ecoleng.2024.107255) (*Ecological Engineering*, 2024)
+    - [Seasonal variation of iron removal in coal mine water discharge lagoons and constructed wetlands](https://doi.org/10.1007/s40710-025-00768-0) (*Environmental Processes*, 2025)
 
 ### Tools
 
