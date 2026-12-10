@@ -6,7 +6,7 @@ I am a data scientist with 9+ years of turning messy real-world data into tools 
 • 🎓 PhD in machine learning for water treatment (predicting how well mine-water systems remove iron)
 • 📋 PMP certified
 • 🌱 Currently building: a RAG document assistant, an AI automation agent and an end-to-end ML prediction service
-• 📍 Open to remote roles in Canada and roles in Halifax, Nova Scotia
+
 
 ### What I've worked on:
 
