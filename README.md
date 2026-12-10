@@ -32,3 +32,7 @@ House-Prices-Predictions	Kaggle challenge predicting house prices in Ames, Iowa
 Use every day: Python, SQL, pandas, scikit-learn, XGBoost, Dataiku, Power BI, Tableau, Alteryx, Azure Synapse
 
 Learning now: FastAPI, Docker, LLM APIs, RAG, agents, Azure AI
+
+### Get in touch
+
+[Website](https://solaokeleji.com) · [LinkedIn](https://www.linkedin.com/in/sola-okeleji) · [Email](mailto:solaokeleji@gmail.com)
