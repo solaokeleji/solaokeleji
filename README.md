@@ -2,7 +2,7 @@
 
 I am a data scientist with 9+ years of turning messy real-world data into tools people actually use. Right now I'm building on that by learning AI engineering: RAG, agents, evals and deployment.
 
-    🔭 Analytics Lead at Deloitte, building data products, automation and ML models
+    🔭 Analytics Lead, building data products, automation and ML models
     🎓 PhD in machine learning for water treatment (predicting how well mine-water systems remove iron)
     📋 PMP certified
     🌱 Currently building: a RAG document assistant, an AI automation agent and an end-to-end ML prediction service
