@@ -16,11 +16,10 @@ I am a data scientist with 9+ years of turning messy real-world data into tools 
 
 ### Projects here
 
-Project	What it does
-Crisis-Risk-Model	Predicts which community mental health patients are at higher risk of crisis referral, from data quality checks through to model evaluation
-Loan-Prediction	Compares classification models to predict loan approval
-Battle-of-the-Neighborhoods	Uses location data to find the best Toronto neighbourhood for a new coffee shop
-House-Prices-Predictions	Kaggle challenge predicting house prices in Ames, Iowa
+    Crisis-Risk-Model: Predicts which community mental health patients are at higher risk of crisis referral, from data quality checks through to model evaluation
+    Loan-Prediction: Compares classification models to predict loan approval
+    Battle-of-the-Neighborhoods: Uses location data to find the best Toronto neighbourhood for a new coffee shop
+    House-Prices-Predictions: Kaggle challenge predicting house prices in Ames, Iowa
 
 ### Research
 
